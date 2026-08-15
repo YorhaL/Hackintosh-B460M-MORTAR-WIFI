@@ -1,3 +1,5 @@
+
+
 # OpenCore EFI For B460M-MORTAR-WIFI
 
 ## 简介
@@ -41,7 +43,7 @@
 
 **请勿直接使用**
 
-1. 下载[最新EFI文件](https://github.com/Spectrelai/Hackintosh-B460M-MORTAR-WIFI/archive/refs/heads/main.zip)，解压复制EFI目录下文件至自己的EFI目录
+1. 下载[最新EFI文件](https://github.com/YorhaL/Hackintosh-B460M-MORTAR-WIFI/archive/refs/heads/main.zip)，解压复制EFI目录下文件至自己的EFI目录
 2. 根据使用的显卡选择`config.uhd630.plist`或`config.rx6600xt.plist`,改名为`config.plist`
 3. 参考[此处](https://dortania.github.io/OpenCore-Install-Guide/config.plist/comet-lake.html#platforminfo)或其他方式配置`config.plist`三码，i7及以下使用iMac20,1机型，i9使用iMac20,2机型
 4. Bios设置打开`D.T.M`（微星自带黑苹果一键设置），关闭`ResizeBar`，如需要win11启动可以再打开PTT
